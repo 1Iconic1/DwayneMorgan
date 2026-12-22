@@ -250,7 +250,9 @@
 				.pf-tile { min-height: 160px; }
 				.pf-chi-grid { grid-template-columns: 1fr; }
 				.pf-shots { grid-template-columns: 1fr; }
-				.pf-phones figure:nth-child(2) { margin-top: 22px; }
+				.pf-phones { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding: 0 16px 14px; margin: 0 -16px; -webkit-overflow-scrolling: touch; }
+				.pf-phones figure { flex: 0 0 168px; scroll-snap-align: center; }
+				.pf-phones figure:nth-child(even) { margin-top: 22px; }
 				.pf-role-logo { width: 76px; height: 76px; }
 				.pf-sec-head { gap: .8rem; }
 			}
@@ -363,6 +365,10 @@
 										<figure>
 											<div class="shot"><img src="images/Tuka_hotel/guest-thea.webp" width="780" height="1688" loading="lazy" alt="Thea asks a few questions about the trip so recommendations fit the guest" /></div>
 											<figcaption>Personalize</figcaption>
+										</figure>
+										<figure>
+											<div class="shot"><img src="images/Tuka_hotel/guest-chat.webp" width="780" height="1688" loading="lazy" alt="Thea recommends a breakfast spot in the hotel, with a card for each pick and a Show me more button" /></div>
+											<figcaption>Recommend</figcaption>
 										</figure>
 										<figure>
 											<div class="shot"><img src="images/Tuka_hotel/guest-explore.webp" width="780" height="1688" loading="lazy" alt="A map of walkable local recommendations with featured picks" /></div>
